@@ -78,7 +78,7 @@ Download On *SourceForge* :
 
 ### How To Install
 
-
+for read more about installing and use setup file can follow [wiki link](https://github.com/Pymmdrza/TransactionGraber_v1/wiki/How-To-Install-Transaction-Grabber 'Wiki Link Transaction Grabber V1') 
 
 
 programmer website [mmdrza.com](https://mmdrza.com 'MMDRZA.COM') and Telegram channel [Cryptoixer](https://Cryptoixer.t.me 'CryptoAttacker Telegram Channel Address') .
